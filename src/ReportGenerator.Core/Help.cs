@@ -3,6 +3,7 @@ using System.Globalization;
 using System.Linq;
 using System.Reflection;
 using Palmmedia.ReportGenerator.Core.Logging;
+using Palmmedia.ReportGenerator.Core.Parser;
 using Palmmedia.ReportGenerator.Core.Reporting;
 
 namespace Palmmedia.ReportGenerator.Core
@@ -48,6 +49,7 @@ namespace Palmmedia.ReportGenerator.Core
 
             Console.WriteLine();
             Console.WriteLine(Properties.Help.Parameters);
+            Console.WriteLine("    " + Properties.Help.Parameters_ResponseFile);
             Console.WriteLine("    " + Properties.Help.Parameters_Reports);
             Console.WriteLine("    " + Properties.Help.Parameters_TargetDirectory);
             Console.WriteLine(string.Format(CultureInfo.InvariantCulture, "    " + Properties.Help.Parameters_ReportTypes, string.Join("|", availableReportTypes.Take(3).Union(new[] { "..." }))));
@@ -67,6 +69,7 @@ namespace Palmmedia.ReportGenerator.Core
 
             Console.WriteLine();
             Console.WriteLine(Properties.Help.Explanations);
+            Console.WriteLine("    " + Properties.Help.Explanations_ResponseFile);
             Console.WriteLine("    " + Properties.Help.Explanations_Reports);
             Console.WriteLine("    " + Properties.Help.Explanations_TargetDirectory);
             Console.WriteLine("    " + Properties.Help.Explanations_ReportTypes);
@@ -100,10 +103,17 @@ namespace Palmmedia.ReportGenerator.Core
 
             Console.WriteLine();
             Console.WriteLine(Properties.Help.Examples);
+            Console.WriteLine("   \"-responsefile:report-generator.args\"");
             Console.WriteLine("   \"-reports:coverage.xml\" \"-targetdir:C:\\report\"");
             Console.WriteLine("   \"-reports:target\\*\\*.xml\" \"-targetdir:C:\\report\" -reporttypes:Latex;HtmlSummary -title:IntegrationTest -tag:v1.4.5");
             Console.WriteLine("   \"-reports:coverage1.xml;coverage2.xml\" \"-targetdir:report\" \"-sourcedirs:C:\\MyProject\" -plugins:CustomReports.dll");
             Console.WriteLine("   \"-reports:coverage.xml\" \"-targetdir:C:\\report\" \"-assemblyfilters:+Included;-Excluded.*\"");
+
+            Console.WriteLine();
+            Console.WriteLine(Properties.Help.Example_ResponseFile);
+            Console.WriteLine("    -reports:build\\reports\\cobertura\\xml\\*.xml");
+            Console.WriteLine("    -sourcedirs:src\\main\\java");
+            Console.WriteLine("    -targetdir:build\\reports\\coverage\\html");
         }
     }
 }

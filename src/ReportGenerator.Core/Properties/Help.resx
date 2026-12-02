@@ -123,6 +123,9 @@
   <data name="Examples" xml:space="preserve">
     <value>Examples:</value>
   </data>
+  <data name="Example_ResponseFile" xml:space="preserve">
+    <value>Example Reponsefile:</value>
+  </data>
   <data name="Explanations" xml:space="preserve">
     <value>Explanations:</value>
   </data>
@@ -152,6 +155,9 @@
   </data>
   <data name="Explanations_Reports" xml:space="preserve">
     <value>Reports:            The coverage reports that should be parsed (separated by semicolon). Globbing is supported.</value>
+  </data>
+  <data name="Explanations_ResponseFile" xml:space="preserve">
+    <value>Responsefile:       All command line parameter in a response file. The file shall contain one parameter per line.</value>
   </data>
   <data name="Explanations_ReportTypes" xml:space="preserve">
     <value>Report types:       The output formats and scope (separated by semicolon).</value>
@@ -204,6 +210,9 @@
   </data>
   <data name="Parameters_Reports" xml:space="preserve">
     <value>["]-reports:&lt;report&gt;[;&lt;report&gt;][;&lt;report&gt;]["]</value>
+  </data>
+  <data name="Parameters_ResponseFile" xml:space="preserve">
+    <value>["]-responsefile:&lt;file-path&gt;["]</value>
   </data>
   <data name="Parameters_ReportTypes" xml:space="preserve">
     <value>[["]-reporttypes:&lt;{0}&gt;[;&lt;{0}&gt;]["]]"</value>

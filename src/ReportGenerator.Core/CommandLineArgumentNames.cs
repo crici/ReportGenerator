@@ -11,6 +11,11 @@ namespace Palmmedia.ReportGenerator.Core
     internal static class CommandLineArgumentNames
     {
         /// <summary>
+        /// The responsefile.
+        /// </summary>
+        public const string Responsefile = "RESPONSEFILE";
+
+        /// <summary>
         /// The reports.
         /// </summary>
         public const string Reports = "REPORTS";

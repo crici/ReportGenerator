@@ -79,6 +79,16 @@ namespace Palmmedia.ReportGenerator.Core.Properties {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Examples:.
+        /// </summary>
+        internal static string Example_ResponseFile {
+            get {
+                return ResourceManager.GetString("Example_ResponseFile", resourceCulture);
+            }
+        }
+        
+        
+        /// <summary>
         ///   Looks up a localized string similar to Explanations:.
         /// </summary>
         internal static string Explanations {
@@ -156,6 +166,15 @@ namespace Palmmedia.ReportGenerator.Core.Properties {
         internal static string Explanations_Reports {
             get {
                 return ResourceManager.GetString("Explanations_Reports", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to ResponseFile:       Command line arguments in a response file. The file shall provide one parameter perline..
+        /// </summary>
+        internal static string Explanations_ResponseFile {
+            get {
+                return ResourceManager.GetString("Explanations_ResponseFile", resourceCulture);
             }
         }
         
@@ -319,6 +338,15 @@ namespace Palmmedia.ReportGenerator.Core.Properties {
         internal static string Parameters_Reports {
             get {
                 return ResourceManager.GetString("Parameters_Reports", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to [&quot;]-responsefile:&lt;file-path&gt;[&quot;].
+        /// </summary>
+        internal static string Parameters_ResponseFile {
+            get {
+                return ResourceManager.GetString("Parameters_ResponseFile", resourceCulture);
             }
         }
         
